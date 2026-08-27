@@ -1,37 +1,30 @@
-# Maven
-target/
-pom.xml.tag
-pom.xml.releaseBackup
-pom.xml.versionsBackup
-pom.xml.asc
-
-# IDE
 .idea/
 *.iml
 *.iws
 *.ipr
-.vscode/
-*.code-workspace
+target/
+.classpath
+.project
+.settings/
+bin/
 
-# OS
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+
 .DS_Store
 Thumbs.db
-
-# Environment
+*.log
 .env
 .env.local
-
-# Logs
-*.log
-logs/
-
-# Database
 *.db
 *.sqlite
 
-# Node (for frontend)
-node_modules/
-npm-debug.log
-yarn-error.log
-dist/
+.vscode/
+*.code-workspace
+
+.gradle/
 build/
